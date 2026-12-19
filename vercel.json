@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "echo Frontend pronto",
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/api/game",
+      "destination": "https://pedro-nice-game-room.pebblymaxim4.chatgpt.site/api/game"
+    }
+  ],
+  "installCommand": ""
+}
